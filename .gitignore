@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project large files and directories
+download/
+models/
+kaggle result/
+trained model/
+training_logs/
+training_output/
+logs/
+emotion_model/
+
+# Archives and weights
+*.zip
+*.pt
+*.pth
+*.h5
+*.hdf5
+*.onnx
+*.weights
+*.pkl
+
+# Datasets
+*.csv
