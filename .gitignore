@@ -16,6 +16,9 @@ training_logs/
 training_output/
 logs/
 emotion_model/
+v11results/
+extract_backups/
+extract_models/
 
 # Archives and weights
 *.zip
